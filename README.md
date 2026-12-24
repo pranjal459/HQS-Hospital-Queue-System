@@ -2,7 +2,7 @@
 
 Online token booking and live queue management for hospitals. Patients book a token from their phone and track their turn, while staff manage the queue from a dashboard.
 
-**Live demo:** `https://your-app.vercel.app`
+**Live demo:** https://hqs-hospital-queue-system.vercel.app
 
 > The backend runs on a free plan, so the first request may take about a minute.
 > This is a demo project. Do not enter real patient data.
